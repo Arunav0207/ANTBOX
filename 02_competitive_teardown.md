@@ -36,16 +36,19 @@ Official documentation
 Official site: https://www.zendesk.com/
 
 Zendesk AI Agents provide AI-supported customer service within Zendesk's support ecosystem.
-Publicly documented capabilities
-- AI agents can generate replies using configured knowledge sources.
-- Teams can connect help-center and external knowledge sources.
-- External knowledge content may depend on its last synchronization.
-- Zendesk documents procedures, authorized actions, and analytics for AI-supported workflows.
+Publicly documented capabilities (documentation reviewed 31 Dec 2026)
+- AI agents answer across messaging, email, web forms, and voice using connected knowledge sources.
+- Teams can configure generative procedures, scripted dialogues, authorised actions, and API integrations.
+- Zendesk's December 2026 workspace update adds a unified Manual tests page for end-to-end customer-experience testing before publication.
+- The conversation simulator supports multi-turn scenario testing with transcripts, run history, status, and errors.
+- Zendesk recommends testing in a sandbox, test widget, or simulator, then reviewing logs and screenshots before activation.
+- Knowledge-source freshness and synchronization remain operational considerations; teams must manage the quality and currency of source content.
 Desk-research strengths
 1. Support-platform integration: AI agents are part of a broader customer-support environment.
 2. Multiple knowledge sources: Teams can connect relevant help content and external sources.
-3. Workflow extensibility: Procedures and authorized actions can support more complex tasks.
-4. Operational monitoring: Analytics can help teams monitor automation and performance.
+3. Workflow extensibility: Generative procedures, dialogues, authorised actions, and API integrations support more complex tasks.
+4. Pre-publication evaluation: Manual tests and conversation simulation provide ways to test realistic conversations and inspect logs before activation.
+5. Operational monitoring: Analytics can help teams monitor automation and performance.
 Risks and open questions
 - External-source sync timing creates a knowledge-freshness consideration.
 - Authorized actions need careful permission and risk controls.
@@ -54,7 +57,11 @@ Risks and open questions
 Official documentation
 1. About AI agents: https://support.zendesk.com/hc/en-us/articles/6970583409690-About-AI-agents
 2. Connecting knowledge sources to power generative replies in AI agents: https://support.zendesk.com/hc/en-us/articles/8357749301658-Connecting-knowledge-sources-to-power-generative-replies-in-AI-agents
-3. How can I train my AI agent and improve suggestions?: https://support.zendesk.com/hc/en-us/articles/7874013120026-How-can-I-train-my-AI-agent-and-improve-suggestions
+3. Manually testing an AI agent (updated Dec 9, 2026): https://support.zendesk.com/hc/en-us/articles/11623968736666-Manually-testing-an-AI-agent
+4. Using the conversation simulator to test your AI agents: https://support.zendesk.com/hc/en-us/articles/11126903515034-Using-the-conversation-simulator-to-test-your-AI-agents
+5. Best practices for testing AI agents (updated Dec 9, 2026): https://support.zendesk.com/hc/en-us/articles/8357751802138-Best-practices-for-testing-AI-agents
+6. Announcing natural language procedures and AI agent workspace updates: https://support.zendesk.com/hc/en-us/articles/11617097098394-Announcing-natural-language-procedures-and-AI-agent-workspace-updates
+7. How can I train my AI agent and improve suggestions?: https://support.zendesk.com/hc/en-us/articles/7874013120026-How-can-I-train-my-AI-agent-and-improve-suggestions
 4. Comparison based on available evidence
 Capability	Intercom Fin	Zendesk AI Agents
 AI-generated support answers	Documented; also tested in Preview	Documented
