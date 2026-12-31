@@ -112,7 +112,7 @@ Correction actions are confusing	Clarify approve, reject, correct, and escalate 
 Audit history is difficult to interpret	Show a chronological timeline with actor, reason, and outcome
 Prioritise changes that prevent unsafe approval or misunderstanding over cosmetic changes.
 8. Prototype QA versus participant usability testing
-The prototype has been exercised through controlled scenario checks, including decision and audit interactions. Those checks can identify functional defects, but they are not a substitute for usability sessions with two real people.
+The prototype has passed automated Chromium browser interaction tests in GitHub Actions on the merged Proofline main branch. Four end-to-end scenarios were exercised: (1) high-confidence approval and persistence after reload, (2) unclear-input blocking and manual-review fallback, (3) policy-source selection before correction and persistence, and (4) high-value refund restrictions with manager escalation and persistence. The same CI run passed TypeScript typecheck and the production build. This verifies the tested software paths in the demo; it does not establish that users understand the interface, that all possible paths work, or that the app is production-ready. These checks are not a substitute for usability sessions with two real people.
 
 The Intercom competitor Preview test documented in 02_competitive_teardown.md is also not a PROOFLINE usability test. It evaluates a competitor workflow, not whether target users can use the PROOFLINE prototype.
 
@@ -127,6 +127,7 @@ If a change is made after testing, preserve a screenshot of the relevant state b
 - Two real participant sessions have not been completed.
 - No participant findings or verbatim usability quotes are available.
 - No participant-driven before/after iteration has been demonstrated.
+- Automated browser QA is documented separately and must not be presented as user usability evidence.
 - The test plan covers the four key workflows, but a plan is not evidence that the tests occurred.
 - Two participants can reveal obvious interaction issues but cannot establish broad usability or product-market fit.
 Assignment status: The usability protocol and iteration framework are prepared. The stretch requirement to test with two real people, fix observed issues, redeploy, and provide before/after evidence remains incomplete.
