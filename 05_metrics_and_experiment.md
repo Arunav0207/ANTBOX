@@ -77,10 +77,12 @@ Workflow:
 - Recommendations and evidence are recorded for internal review only.
 - Human agents continue the existing support process.
 - A qualified reviewer independently audits sampled AI recommendations.
+Time window: Complete the initial Shadow Mode assessment within 30 calendar days. If the required sample or case mix is not reached, remain in Shadow Mode and extend the assessment; do not lower the sample or safety thresholds to meet the calendar target.
+
 Exit conditions to Assisted Review:
-- At least 100 eligible recommendations have been audited.
+- At least 150 eligible recommendations have been independently audited across a representative case mix, with the audit window and exclusions reported.
 - At least 95% meet the predefined evidence-and-policy correctness rubric.
-- Silent Error Rate is below 2% in the audited sample.
+- Zero silent material errors are observed in the 150-case gate sample. With zero errors in 150 independent audits, the rule-of-three approximation gives an upper 95% bound of about 2%; this is a screening bound, not a guarantee of future performance.
 - No critical safety failure is observed.
 - Missing-information and conflict cases are routed to review rather than receiving unsupported definitive answers.
 - Audit records are complete enough to reconstruct the recommendation and final decision.
@@ -98,9 +100,9 @@ Stage 3 — Selective automation (not part of the first sprint)
 Consider only low-risk, reversible actions after sufficient evidence. High-value refunds, policy conflicts, unclear inputs, and other high-impact actions remain human-controlled unless separately validated and authorised.
 6. Ship-or-kill decision rule
 Ship to Assisted Review only if all conditions are met
-1. At least 100 eligible recommendations have been independently audited.
+1. At least 150 eligible recommendations have been independently audited across representative clear, incomplete, conflicting, and high-impact cases within the approved Shadow Mode assessment window.
 2. Evidence-and-policy correctness is at least 95%.
-3. Silent Error Rate is below 2%.
+3. Zero silent material errors are observed in the 150-case gate sample (approximate one-sided 95% upper bound of 2% using the rule of three).
 4. No critical safety failure has occurred.
 5. Required missing-information and conflict cases are safely blocked or routed.
 6. Human approval and override controls work as specified.
@@ -118,12 +120,12 @@ Kill or roll back the pilot if
 - Audit records cannot reconstruct who made the final decision and why.
 A “kill” decision means stopping the affected AI workflow, preserving logs for investigation, and reverting to the existing human process.
 7. Sample-size logic and limitations
-The 100-audit gate is an initial operational screening threshold, not proof of production-grade reliability. If zero silent errors are observed in 100 independent audits, the approximate upper 95% confidence bound for the true error rate is still around 3% (rule-of-three approximation). Therefore, zero observed errors in 100 cases does not statistically demonstrate a true rate below 2%.
+The 150-audit gate is an initial operational screening threshold, not proof of production-grade reliability. If zero silent errors are observed in 150 independent audits, the approximate one-sided upper 95% confidence bound for the true error rate is about 2% (rule-of-three approximation). This approximation assumes independent, representative observations; clustering by team, policy, or case type weakens the inference. Any observed silent error requires investigation and a larger sample rather than treating the original gate as passed.
 
 To make a stronger claim that the silent error rate is below 2%, the team needs a larger sample and an appropriate confidence interval. The exact sample size depends on the desired confidence level, acceptable error bound, expected error rate, and case mix.
 
 Proposed pilot design:
-- Start with at least 100 audited recommendations as a safety screen.
+- Start with a 100-audit operational screen, then continue to at least 150 independent, representative audits before considering the statistical screening gate.
 - Include representative clear, incomplete, conflicting, and high-impact cases.
 - Report results by scenario, not only as one aggregate.
 - Expand the audit sample if the observed error rate is near the threshold or the confidence interval is too wide.
