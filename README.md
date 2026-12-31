@@ -64,6 +64,12 @@ This is a prototype, not a production-ready AI system.
 - The usability testing framework is documented, but two-person external usability testing has not been completed.
 - Metrics and experiment thresholds are proposed targets, not measured product results.
 
+## Prototype Engineering Verification
+
+The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and four Playwright browser interaction tests covering approval, manual review, policy conflict correction, and high-value escalation.
+
+These are automated checks of the demo application. They do not replace external user research or usability testing, and they do not imply a production AI backend.
+
 ## Repository Structure
 
 ```text
