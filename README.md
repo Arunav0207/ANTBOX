@@ -28,6 +28,7 @@ PROOFLINE is built around three principles:
 | [03 — PRD and Strategy](03_prd_and_strategy.md) | Product requirements, prioritisation and AI failure handling |
 | [04 — Usability and Iteration](04_usability_and_iteration.md) | Usability evaluation and iteration plan |
 | [05 — Metrics and Experiment](05_metrics_and_experiment.md) | Success metrics, guardrails and experiment design |
+| [06 — Final Compliance Audit](06_final_compliance_audit.md) | Requirement-by-requirement status and evidence-based release assessment |
 
 ## Competitive Test Evidence
 
