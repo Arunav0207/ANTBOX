@@ -29,6 +29,7 @@ PROOFLINE is built around three principles:
 | [04 — Usability and Iteration](04_usability_and_iteration.md) | Usability evaluation and iteration plan |
 | [05 — Metrics and Experiment](05_metrics_and_experiment.md) | Success metrics, guardrails and experiment design |
 | [06 — Final Compliance Audit](06_final_compliance_audit.md) | Requirement-by-requirement status and evidence-based release assessment |
+| [Final Submission Guide](FINAL_SUBMISSION_GUIDE.md) | Submission links, evaluator test sequence, limitations and interview demo script |
 
 ## Competitive Test Evidence
 
@@ -44,7 +45,7 @@ The case-review screen separates four evidence states: **What we know**, **What 
 
 ## Prototype Scope
 
-The prototype demonstrates four decision scenarios:
+The prototype demonstrates five decision scenarios:
 
 - Clear supporting evidence
 - Unclear or incomplete input
@@ -72,7 +73,7 @@ This is a prototype, not a production-ready AI system.
 
 ## Prototype Engineering Verification
 
-The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). The Proof Gap and Evidence Trail are implemented in merged [PR #4](https://github.com/Arunav0207/Proofline/pull/4), with a fifth missing-exception-policy scenario and dedicated browser test in merged [PR #5](https://github.com/Arunav0207/Proofline/pull/5). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and four Playwright browser interaction tests covering approval, manual review, policy conflict correction, and high-value escalation.
+The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). The Proof Gap and Evidence Trail are implemented in merged [PR #4](https://github.com/Arunav0207/Proofline/pull/4), with a fifth missing-exception-policy scenario and dedicated browser test in merged [PR #5](https://github.com/Arunav0207/Proofline/pull/5). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and five Playwright browser interaction tests covering approval, manual review, policy conflict correction, high-value escalation, and the missing damage-exception policy fallback.
 
 These are automated checks of the demo application. They do not replace external user research or usability testing, and they do not imply a production AI backend.
 
@@ -87,5 +88,7 @@ PROOFLINE/
 ├── 03_prd_and_strategy.md
 ├── 04_usability_and_iteration.md
 ├── 05_metrics_and_experiment.md
+├── 06_final_compliance_audit.md
+├── FINAL_SUBMISSION_GUIDE.md
 └── README.md
 ```
