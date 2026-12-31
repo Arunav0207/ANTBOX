@@ -11,6 +11,8 @@ The product addresses a central trust problem: teams lose confidence in AI when 
 
 [Open PROOFLINE](https://proofline-red-eta.vercel.app/)
 
+**Deployment warning (31 Dec 2026):** The latest Proofline main commit passed its Vercel status check, but a fresh fetch of this public alias still returned the older four-case interface without the Proof Gap or fifth exception scenario. The alias is not yet verified as serving the latest build. See [FINAL_SUBMISSION_GUIDE.md](FINAL_SUBMISSION_GUIDE.md) and [06_final_compliance_audit.md](06_final_compliance_audit.md).
+
 ## Product Approach
 
 PROOFLINE is built around three principles:
