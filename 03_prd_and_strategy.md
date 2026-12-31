@@ -6,6 +6,9 @@ Primary workflow: Review AI recommendations for refunds and customer escalations
 Product vision
 Make AI-assisted customer-support decisions inspectable, correctable, and controllable.
 
+Signature mechanism — The Proof Gap
+Every recommendation is decomposed into four review states: (1) what is supported by evidence, (2) what cannot be proven because facts are missing or unsupported, (3) what conflicts across sources, and (4) what requires human judgement. The Evidence Trail connects the recommendation to its evidence, unresolved gap, required human action, and final Decision Receipt. This is implemented in the prototype as deterministic logic over synthetic case fixtures; it is not a live model evaluator.
+
 PROOFLINE is not intended to automate every support decision. It helps support teams verify the evidence behind a recommendation, identify what is missing or contradictory, and retain human control over consequential decisions.
 2. Problem statement
 AI support tools can produce fluent recommendations that rely on outdated policies, incomplete ticket details, or incorrect assumptions. The answer may sound confident even when the evidence is insufficient.
@@ -33,6 +36,7 @@ PROOFLINE supports the review and decision process. It does not independently is
 1. Evidence before confidence: A confidence label must not substitute for inspectable evidence.
 2. Separate facts from assumptions: Ticket facts, policy rules, and inferred details must not be blended.
 3. Make uncertainty actionable: State what is missing and what the user should do next.
+4. Make the proof gap visible: Separate verified evidence, unsupported claims, conflicts, and human-only decisions rather than collapsing them into one confidence score.
 4. Human control for consequential actions: High-impact actions require an authorised human decision.
 5. Preserve corrections: Record what the AI recommended, what the human changed, and why.
 6. Do not imply approval prematurely: Avoid affirmative eligibility language until required facts have been verified.
