@@ -70,7 +70,7 @@ This is a prototype, not a production-ready AI system.
 
 ## Prototype Engineering Verification
 
-The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). The Proof Gap and Evidence Trail enhancement is being validated in [PR #4](https://github.com/Arunav0207/Proofline/pull/4). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and four Playwright browser interaction tests covering approval, manual review, policy conflict correction, and high-value escalation.
+The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). The Proof Gap and Evidence Trail are implemented in the merged [PR #4](https://github.com/Arunav0207/Proofline/pull/4). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and four Playwright browser interaction tests covering approval, manual review, policy conflict correction, and high-value escalation.
 
 These are automated checks of the demo application. They do not replace external user research or usability testing, and they do not imply a production AI backend.
 
