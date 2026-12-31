@@ -5,7 +5,7 @@
 
 PROOFLINE is a prototype of an AI workflow copilot designed to help customer support teams review AI-generated recommendations before taking operational decisions.
 
-The product addresses a central trust problem: teams lose confidence in AI when recommendations are difficult to verify, evidence is unclear, or mistakes are difficult to correct.
+The product addresses a central trust problem: teams lose confidence in AI when recommendations are difficult to verify, evidence is unclear, or mistakes are difficult to correct. Its signature interaction is **The Proof Gap**: a four-part view of what is supported, what cannot be proven, what conflicts, and what requires human judgement. An Evidence Trail connects the recommendation to its sources, unresolved gap, human action, and final Decision Receipt.
 
 ## Live Prototype
 
@@ -37,6 +37,10 @@ An Intercom Fin Preview test was conducted using a synthetic refund policy.
 
 The test examined how Fin handles missing refund information and whether its proposed procedure prevents premature eligibility confirmation.
 
+## Signature Experience — The Proof Gap
+
+The case-review screen separates four evidence states: **What we know**, **What we cannot prove**, **What conflicts**, and **What requires human judgement**. Source references jump to the supporting evidence panel. An Evidence Trail makes the decision path legible from recommendation to final human outcome. This is deterministic demonstration logic over synthetic cases, not live model inference.
+
 ## Prototype Scope
 
 The prototype demonstrates four decision scenarios:
@@ -66,7 +70,7 @@ This is a prototype, not a production-ready AI system.
 
 ## Prototype Engineering Verification
 
-The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and four Playwright browser interaction tests covering approval, manual review, policy conflict correction, and high-value escalation.
+The linked prototype source is maintained in [the PROOFLINE application repository](https://github.com/Arunav0207/Proofline). The Proof Gap and Evidence Trail enhancement is being validated in [PR #4](https://github.com/Arunav0207/Proofline/pull/4). Its GitHub Actions checks passed on the merged `main` branch, including TypeScript typecheck, production build, and four Playwright browser interaction tests covering approval, manual review, policy conflict correction, and high-value escalation.
 
 These are automated checks of the demo application. They do not replace external user research or usability testing, and they do not imply a production AI backend.
 
