@@ -108,7 +108,7 @@ For the merged fifth-scenario release, GitHub Actions passed:
 - Chromium installation.
 - Five end-to-end browser tests.
 
-The Vercel status check for the merged application commit reported success. A successful deployment check does not by itself prove that every public alias is serving the newest page content. Open the public URL and confirm the fifth scenario and Proof Gap are visible before presenting it as the latest release.
+The Vercel status check for the merged application commit reported success. A fresh public-page fetch returned the older four-case interface and did not expose the Proof Gap or fifth scenario, even though Vercel's status check for the latest commit succeeded. Treat the public alias as stale or connected to a different deployment. Do not submit that URL as the final live build until the Vercel project is repointed/redeployed and the Proof Gap plus fifth case are visibly present.
 
 ## 12. Local setup (optional)
 
@@ -131,6 +131,7 @@ Keep the terminal open and visit `http://localhost:3000` on the same computer. T
 - [ ] Paste the ANTBOX repository URL: https://github.com/Arunav0207/ANTBOX
 - [ ] Paste the public prototype URL: https://proofline-red-eta.vercel.app/
 - [ ] Confirm both links open without requiring the reviewer to sign in.
+- [ ] Fix the Vercel alias/deployment mapping so it serves the merged Proofline main branch.
 - [ ] Open the public prototype in a private/incognito browser window and verify the latest Proof Gap and exception scenario are present.
 - [ ] Ensure the README and all six documentation files are visible in the public repository.
 - [ ] Do not claim that the research minimum, full hands-on competitor testing or external usability sessions are complete.
@@ -173,10 +174,10 @@ The following cannot be completed honestly by repository automation:
 1. Conduct the required genuine interviews or collect the required genuine survey responses.
 2. Complete the remaining hands-on competitor tasks using accessible competitor accounts.
 3. Run two external participant usability sessions and document their actual feedback.
-4. Personally verify the latest public deployment in a browser before submission.
+4. Correct the Vercel project/production alias mapping (requires access to the connected Vercel project), then personally verify the latest public deployment in a browser before submission.
 
 These are evidence and participant-access requirements, not code tasks. See [06_final_compliance_audit.md](06_final_compliance_audit.md) for the full status.
 
 ## 16. Final readiness decision
 
-**READY AFTER SPECIFIC MANUAL ACTIONS** if the evaluator requires all mandatory research and usability criteria. The product implementation and automated engineering checks are substantially complete, but the assignment is not fully rubric-complete. Do not represent it as such.
+**NOT READY** until the public deployment alias serves the latest build. After that deployment blocker is fixed, the assignment still requires the manual research and usability evidence listed above. The product implementation and automated engineering checks are substantially complete, but the assignment is not fully rubric-complete. Do not represent it as such.
